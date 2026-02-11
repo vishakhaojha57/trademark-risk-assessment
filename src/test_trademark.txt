@@ -1,0 +1,3 @@
+Mark Name: SuperSoftware
+Class: 9
+Goods/Services: Computer software for managing data, business operations, analytics, and cloud services.
